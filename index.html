@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ちょっと助けて｜知らない人に、ちょっと優しくできる世界。事前登録受付中</title>
+<meta name="description" content="「ちょっと助けて」は、近くにいる知らない人同士が、名前を出さずに数分で終わる親切でつながるアプリ。終わったら「ありがとう」だけ残して解散。Android先行・基本無料。事前登録受付中。">
+<meta name="theme-color" content="#141a33">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ちょっと助けて（Chotto-Help）">
+<meta property="og:title" content="ちょっと助けて｜知らない人に、ちょっと優しくできる世界。">
+<meta property="og:description" content="近くにいる誰かと、数分の親切でつながるアプリ。Android先行・基本無料。事前登録受付中。">
+<meta property="og:image" content="assets/ogp.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ちょっと助けて｜知らない人に、ちょっと優しくできる世界。">
+<meta name="twitter:description" content="近くにいる誰かと、数分の親切でつながるアプリ。Android先行・基本無料。事前登録受付中。">
+<meta name="twitter:image" content="assets/ogp.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700;900&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- SVG sprite : 細い線＋アンバーの灯り、で統一 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-battery" viewBox="0 0 32 32"><rect x="4" y="9" width="21" height="14" rx="3.5"/><path d="M28 14v4"/><path d="M15 12l-3 4.5h4.5L13.5 21"/><circle cx="24" cy="6" r="1.6" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-tissue" viewBox="0 0 32 32"><rect x="5" y="14" width="22" height="12" rx="3"/><path d="M11 14c.6-5 3-8 5-8s4.4 3 5 8"/><path d="M12 20h8"/><circle cx="25" cy="7" r="1.6" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-sign" viewBox="0 0 32 32"><path d="M16 4v24"/><path d="M7 8h14l3.5 3.5L21 15H7z"/><path d="M25 19H11l-3.5 3.5L11 26h14"/><circle cx="25" cy="5" r="1.6" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 32 32"><rect x="4" y="9" width="24" height="16" rx="3.5"/><circle cx="16" cy="17" r="4.5"/><path d="M11 9l1.6-3h6.8L21 9"/><circle cx="24.5" cy="13" r="1.4" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 32 32"><rect x="6" y="11" width="20" height="16" rx="3.5"/><path d="M12 11V8a4 4 0 0 1 8 0v3"/><path d="M6 18h20"/><circle cx="16" cy="18" r="1.7" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 32 32"><path d="M5 27l11-11"/><path d="M16 16l6-6 4 1 1 4-6 6"/><path d="M9 25l-2-2"/><circle cx="25" cy="6" r="1.6" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-umbrella" viewBox="0 0 32 32"><path d="M4 16a12 12 0 0 1 24 0z"/><path d="M16 16v9a2.5 2.5 0 0 0 5 0"/><circle cx="16" cy="4" r="1.5" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 32 32"><path d="M16 28s-8-7-8-14a8 8 0 0 1 16 0c0 7-8 14-8 14z"/><circle cx="16" cy="14" r="3" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 32 32"><path d="M16 4l9 3.5V15c0 6.5-4 10.5-9 13-5-2.5-9-6.5-9-13V7.5z"/><path d="M12 15.5l3 3 5.5-6" stroke="#ffb547"/></symbol>
+    <symbol id="i-mask" viewBox="0 0 32 32"><circle cx="16" cy="12" r="5"/><path d="M6 27c1.2-5.5 5-8 10-8s8.8 2.5 10 8"/><circle cx="24.5" cy="6" r="1.6" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 32 32"><path d="M8 28V5"/><path d="M8 6h16l-3 5 3 5H8"/><circle cx="26" cy="25" r="1.6" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 9v7l4.5 3"/><circle cx="16" cy="16" r="1.5" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-link" viewBox="0 0 32 32"><circle cx="9" cy="16" r="4.5"/><circle cx="23" cy="16" r="4.5"/><path d="M13.5 16h5" stroke-dasharray="1.5 2.5"/><path d="M9 7.5v-2M23 26.5v-2" /><circle cx="16" cy="7" r="1.6" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 32 32"><rect x="7" y="14" width="18" height="13" rx="3"/><path d="M11 14v-3a5 5 0 0 1 10 0v3"/><circle cx="16" cy="20.5" r="1.7" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-person" viewBox="0 0 32 32"><circle cx="16" cy="11" r="5"/><path d="M6 27c1.2-5.5 5-8 10-8s8.8 2.5 10 8"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 32 32"><rect x="5" y="13" width="22" height="14" rx="2.5"/><path d="M4 9h24v4H4zM16 9v18"/><path d="M16 9c-1-4-6-4-5.5-1 .3 1.6 3 1 5.5 1zM16 9c1-4 6-4 5.5-1-.3 1.6-3 1-5.5 1z"/><circle cx="16" cy="20" r="1.6" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 32 32"><path d="M16 27s-10-6-10-13.5A5.5 5.5 0 0 1 16 10a5.5 5.5 0 0 1 10 3.5C26 21 16 27 16 27z"/><circle cx="16" cy="16" r="1.7" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-building" viewBox="0 0 32 32"><rect x="7" y="6" width="18" height="21" rx="2"/><path d="M12 11h2M18 11h2M12 16h2M18 16h2M14 27v-5h4v5"/><circle cx="26" cy="5" r="1.6" fill="#ffb547" stroke="none"/></symbol>
+    <symbol id="i-town" viewBox="0 0 32 32"><path d="M4 27V15l7-4v16M11 27V9l8-4v22M19 27V14l9 3v10M3 27h26"/><circle cx="15" cy="13" r="1.4" fill="#ffb547" stroke="none"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header class="hd" id="top">
+  <div class="hd__in">
+    <a class="logo" href="#top" aria-label="ちょっと助けて ページ先頭へ">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="9" cy="21" r="3.4" fill="#ffb547"/><circle cx="23" cy="10" r="3.4" fill="#ffb547" opacity=".75"/><path d="M11.5 19l9-7" stroke="#ffb547" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="1 3.2" fill="none"/><circle cx="9" cy="21" r="7" fill="#ffb547" opacity=".16"/><circle cx="23" cy="10" r="7" fill="#ffb547" opacity=".12"/></svg>
+      <span class="logo__t">ちょっと助けて<small>Chotto-Help</small></span>
+    </a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="#can">頼めること</a>
+      <a href="#how">使い方</a>
+      <a href="#points">ありがとうポイント</a>
+      <a href="#safety">安心の仕組み</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn--sm" href="#register">事前登録</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero" id="hero" aria-labelledby="hero-h">
+  <canvas class="hero__cv" id="heroCv" aria-hidden="true"></canvas>
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <p class="hero__tag rv"><span class="dot"></span>Android先行・基本無料　事前登録受付中</p>
+      <h1 id="hero-h" class="hero__h rv"><span class="ph">知らない人に、</span><span class="ph">ちょっと優しく</span><span class="ph">できる世界。</span></h1>
+      <p class="hero__sub rv">近くにいる誰かと、<span class="ph">数分の親切でつながるアプリ。</span></p>
+      <div class="hero__cta rv">
+        <a class="btn btn--lg" href="#register">事前登録する（Android先行）</a>
+        <a class="link-arrow" href="#what">どんなアプリ？</a>
+      </div>
+      <p class="note hero__note rv">※iPhone版は対応予定です。</p>
+    </div>
+
+    <div class="hero__ph rv" aria-hidden="true">
+      <div class="phone" style="--pw:262px">
+        <div class="phone__screen">
+          <div class="scr scr--hero is-on">
+            <div class="map"></div>
+            <div class="me"><i></i></div>
+            <div class="toast">
+              <svg class="ic" width="22" height="22"><use href="#i-heart"/></svg>
+              <span><b>ありがとうが届きました</b><small>ポイントがたまりました</small></span>
+            </div>
+            <div class="sheet">
+              <p class="sheet__from"><span class="av"></span>近くの人からのお願い</p>
+              <p class="sheet__ask">モバイルバッテリー、<br>10分だけ貸してくれませんか？</p>
+              <p class="sheet__meta"><svg class="ic" width="14" height="14"><use href="#i-pin"/></svg>120m先　・　歩いて2分</p>
+              <span class="abtn">助ける<i class="tap"></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. これって何？ ============ -->
+<section class="what" id="what" aria-labelledby="what-h">
+  <div class="wrap what__in">
+    <div class="what__head rv">
+      <p class="label label--dk"><span>00</span>WHAT IS IT</p>
+      <h2 id="what-h" class="h2 h2--dk">「ちょっと助けて」って何？</h2>
+      <p class="what__lead">近くにいる知らない人同士が、名前を出さずに、数分で終わる親切でつながる位置情報アプリです。終わったら「ありがとう」だけ残して解散。</p>
+    </div>
+    <ol class="three">
+      <li class="rv"><b class="three__n">1</b><div><h3>近くの人に</h3><p>投稿は、今いる場所の周りにだけ届きます。</p></div></li>
+      <li class="rv"><b class="three__n">2</b><div><h3>数分で</h3><p>会って、渡して、終わり。最短3分ほどのやり取りです。</p></div></li>
+      <li class="rv"><b class="three__n">3</b><div><h3>ありがとうが返る</h3><p>助けた人には「ありがとうポイント」がたまります。</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 3. STORY ============ -->
+<section class="story" id="story" aria-labelledby="story-h">
+  <div class="wrap story__in">
+    <p class="label label--dk rv"><span>01</span>STORY</p>
+    <h2 id="story-h" class="sr">こんな経験、ありませんか</h2>
+    <p class="st st--a rv">テーマパークで、<br><span class="ph">充電が3%。</span></p>
+    <p class="st st--b rv">花粉で、<br><span class="ph">ティッシュが切れた。</span></p>
+    <p class="st st--a rv">旅先で、<br><span class="ph">駅がわからない。</span></p>
+    <p class="st st--c rv">すぐ近くに、<br><span class="ph">持っている人はいた。</span></p>
+    <p class="st st--c st--dim rv">でも、<span class="ph">声をかけられなかった。</span></p>
+    <p class="st st--end rv"><span class="ph">その「ちょっと」を、</span><span class="ph">届ける。</span></p>
+  </div>
+</section>
+<div class="dawn" aria-hidden="true"></div>
+
+<!-- ============ 4. 頼めること ============ -->
+<section class="can" id="can" aria-labelledby="can-h">
+  <div class="wrap">
+    <div class="can__head rv">
+      <p class="label"><span>02</span>WHAT YOU CAN ASK</p>
+      <h2 id="can-h" class="h2"><span class="ph">頼めるのは、</span><span class="ph">モノだけじゃない。</span></h2>
+      <p class="lead">充電も、道案内も、写真も。<br class="pc">数分で終わることなら、なんでも。</p>
+    </div>
+    <ul class="asks">
+      <li class="ask ask--l rv"><svg class="ic" width="34" height="34"><use href="#i-battery"/></svg><span>モバイルバッテリーを<b>10分</b>だけ</span></li>
+      <li class="ask rv"><svg class="ic" width="30" height="30"><use href="#i-tissue"/></svg><span>ポケットティッシュを<b>1枚</b></span></li>
+      <li class="ask ask--r rv"><svg class="ic" width="30" height="30"><use href="#i-sign"/></svg><span>駅の方向を教えて</span></li>
+      <li class="ask rv"><svg class="ic" width="30" height="30"><use href="#i-camera"/></svg><span>写真を撮ってほしい</span></li>
+      <li class="ask ask--l rv"><svg class="ic" width="30" height="30"><use href="#i-bag"/></svg><span>荷物を少し見ていてほしい</span></li>
+      <li class="ask rv"><svg class="ic" width="30" height="30"><use href="#i-tool"/></svg><span>ドライバーを少しだけ</span></li>
+      <li class="ask ask--r rv"><svg class="ic" width="30" height="30"><use href="#i-umbrella"/></svg><span>傘に入れて</span></li>
+      <li class="ask rv"><svg class="ic" width="30" height="30"><use href="#i-pin"/></svg><span>はぐれた待ち合わせ場所を探して</span></li>
+    </ul>
+    <p class="note rv">※上記は利用イメージの例です。</p>
+  </div>
+</section>
+
+<!-- ============ 5. 近くに届く（図1） ============ -->
+<section class="near" id="near" aria-labelledby="near-h">
+  <div class="wrap near__in">
+    <div class="near__txt rv">
+      <p class="label label--dk"><span>03</span>NEARBY</p>
+      <h2 id="near-h" class="h2 h2--dk"><span class="ph">助けを求めると、</span><span class="ph">近くの人にだけ届く。</span></h2>
+      <p class="lead lead--dk">投稿した場所から、まわりに波のように広がります。届くのは圏内にいる人だけ。遠くの誰かに通知が飛ぶことはありません。</p>
+    </div>
+    <figure class="fig near__fig rv" id="figNear">
+      <svg class="near__svg" viewBox="0 0 360 300" role="img" aria-labelledby="nearT nearD">
+        <title id="nearT">近くに届く図</title>
+        <desc id="nearD">投稿地点から約300メートルの円が広がり、圏内にいる5人の点が光って、そのうち1人から「助ける」が返ってきます。圏外の4人の点は暗いままです。</desc>
+        <rect width="360" height="300" rx="22" fill="#1b2243"/>
+        <g class="blocks" fill="#252d55">
+          <rect x="14" y="14" width="64" height="44" rx="6"/><rect x="92" y="14" width="86" height="44" rx="6"/><rect x="192" y="14" width="70" height="44" rx="6"/><rect x="276" y="14" width="70" height="44" rx="6"/>
+          <rect x="14" y="72" width="64" height="54" rx="6"/><rect x="92" y="72" width="40" height="54" rx="6"/><rect x="146" y="72" width="32" height="54" rx="6"/><rect x="192" y="72" width="70" height="54" rx="6"/><rect x="276" y="72" width="70" height="54" rx="6"/>
+          <rect x="14" y="140" width="64" height="58" rx="6"/><rect x="92" y="140" width="86" height="58" rx="6"/><rect x="192" y="140" width="34" height="58" rx="6"/><rect x="240" y="140" width="22" height="58" rx="6"/><rect x="276" y="140" width="70" height="58" rx="6"/>
+          <rect x="14" y="212" width="64" height="74" rx="6"/><rect x="92" y="212" width="86" height="74" rx="6"/><rect x="192" y="212" width="70" height="74" rx="6"/><rect x="276" y="212" width="70" height="74" rx="6"/>
+        </g>
+        <!-- 圏 -->
+        <circle class="ring-fix" cx="180" cy="135" r="104" fill="#ffb547" fill-opacity=".07" stroke="#ffb547" stroke-opacity=".55" stroke-dasharray="3 5" stroke-width="1.3"/>
+        <circle class="rip rip1" cx="180" cy="135" r="104" fill="none" stroke="#ffb547" stroke-width="1.6"/>
+        <circle class="rip rip2" cx="180" cy="135" r="104" fill="none" stroke="#ffb547" stroke-width="1.2"/>
+        <text x="180" y="43" text-anchor="middle" font-size="10.5" fill="#ffd28a" font-weight="700">約300m圏</text>
+        <!-- 圏外の人 -->
+        <g fill="#4b5380">
+          <circle cx="36" cy="40" r="5"/><circle cx="326" cy="100" r="5"/><circle cx="48" cy="262" r="5"/><circle cx="318" cy="248" r="5"/>
+        </g>
+        <!-- 圏内の人 -->
+        <g class="ppl">
+          <circle cx="104" cy="96" r="5" fill="#4b5380"/><circle class="lit lit1" cx="104" cy="96" r="5" fill="#ffb547"/><circle class="halo lit1" cx="104" cy="96" r="11" fill="#ffb547" fill-opacity=".25"/>
+          <circle cx="254" cy="84" r="5" fill="#4b5380"/><circle class="lit lit2" cx="254" cy="84" r="5" fill="#ffb547"/><circle class="halo lit2" cx="254" cy="84" r="11" fill="#ffb547" fill-opacity=".25"/>
+          <circle cx="112" cy="196" r="5" fill="#4b5380"/><circle class="lit lit2" cx="112" cy="196" r="5" fill="#ffb547"/><circle class="halo lit2" cx="112" cy="196" r="11" fill="#ffb547" fill-opacity=".25"/>
+          <circle cx="262" cy="186" r="5" fill="#4b5380"/><circle class="lit lit3" cx="262" cy="186" r="5" fill="#ffb547"/><circle class="halo lit3" cx="262" cy="186" r="11" fill="#ffb547" fill-opacity=".25"/>
+          <circle cx="206" cy="76" r="5" fill="#4b5380"/><circle class="lit lit1" cx="206" cy="76" r="5" fill="#ffb547"/><circle class="halo lit1" cx="206" cy="76" r="11" fill="#ffb547" fill-opacity=".25"/>
+        </g>
+        <!-- 返ってくる線と吹き出し -->
+        <path class="back" d="M254 84 L184 132" stroke="#ffd28a" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/>
+        <g class="bub"><rect x="236" y="50" width="62" height="22" rx="11" fill="#fff6ea"/><path d="M252 72l-3 6 8-6z" fill="#fff6ea"/><text x="267" y="65" text-anchor="middle" font-size="11" font-weight="700" fill="#141a33">助ける</text></g>
+        <!-- あなた -->
+        <circle cx="180" cy="135" r="16" fill="#ffb547" fill-opacity=".28"/>
+        <circle cx="180" cy="135" r="7" fill="#ffb547"/>
+        <text x="180" y="168" text-anchor="middle" font-size="10.5" fill="#fff6ea" font-weight="700">あなた</text>
+        <text x="30" y="296" font-size="9" fill="#9aa0c4">圏外：通知は届きません</text>
+      </svg>
+      <figcaption>投稿した場所から約300m。圏内の人にだけ届き、「助ける」が返ってきます。<span class="note note--dk">※距離は一例です。</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 6. 使い方 ============ -->
+<section class="how" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="how__head rv">
+      <p class="label"><span>04</span>HOW IT WORKS</p>
+      <h2 id="how-h" class="h2"><span class="ph">投稿から最短3分で、</span><span class="ph">ありがとう。</span></h2>
+    </div>
+
+    <!-- 図2 -->
+    <figure class="fig tl rv" id="figTl" aria-labelledby="tlCap">
+      <div class="tl__bar" aria-hidden="true"><i class="tl__fill"></i></div>
+      <ol class="tl__list">
+        <li data-at="0"><time>0:00<em>例</em></time><b>投稿</b><span>「ちょっと助けて」を送る</span></li>
+        <li data-at=".3"><time>0:30<em>例</em></time><b>マッチ</b><span>近くの人が「助ける」</span></li>
+        <li data-at=".62"><time>2:00<em>例</em></time><b>合流</b><span>地図を見ながら会う</span></li>
+        <li data-at=".98"><time>3:00<em>例</em></time><b>ありがとう</b><span>お礼を送って解散</span></li>
+      </ol>
+      <figcaption id="tlCap">頼む前から終わるまで、最短でこのくらい。<span class="note">※時間は目安の例で、状況により変わります。</span></figcaption>
+    </figure>
+
+    <div class="how__grid">
+      <div class="how__phone" aria-hidden="true">
+        <div class="phone" id="stepPhone" style="--pw:290px">
+          <div class="phone__screen">
+            <div class="scr" data-scr="1">
+              <div class="map"></div><div class="me"><i></i></div><div class="pulse"></div>
+              <div class="sheet sheet--post">
+                <p class="sheet__t">ちょっと助けて</p>
+                <p class="field">モバイルバッテリー、10分だけ貸してくれませんか？</p>
+                <p class="sheet__meta"><svg class="ic" width="14" height="14"><use href="#i-pin"/></svg>届く範囲　約300m</p>
+                <span class="abtn">投稿する</span>
+              </div>
+            </div>
+            <div class="scr" data-scr="2">
+              <div class="map"></div><div class="me"><i></i></div><div class="dotp"></div>
+              <div class="sheet">
+                <p class="sheet__from"><span class="av"></span>「ほたる」さんが助けてくれます</p>
+                <p class="sheet__meta"><span class="vbadge">本人確認済</span>120m先　・　歩いて2分</p>
+                <span class="abtn">お願いする</span>
+              </div>
+            </div>
+            <div class="scr" data-scr="3">
+              <div class="map map--s"></div><div class="me me--s"><i></i></div><div class="dotp dotp--s"></div><div class="route"></div>
+              <div class="chat">
+                <p class="bub bub--l">今、改札の前にいます</p>
+                <p class="bub bub--r">青いバッグです。すぐ行きます</p>
+                <p class="bub bub--l">見つけました！</p>
+              </div>
+            </div>
+            <div class="scr scr--thx" data-scr="4">
+              <div class="glow"></div>
+              <p class="thx">ありがとう</p>
+              <p class="thx__s">助けてくれた人に、気持ちだけ届けます。</p>
+              <p class="thx__r"><svg class="ic" width="14" height="14"><use href="#i-clock"/></svg>返却は 15:30 にお知らせします</p>
+              <span class="abtn">ありがとうを送る</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li class="step" data-step="1">
+          <div class="step__fig" data-fig="1" aria-hidden="true"></div>
+          <div class="step__txt">
+<p class="step__n">STEP 1</p>
+          <h3>「ちょっと助けて」を投稿</h3>
+          <p>困りごとを一言。今いる場所から、周りの人に届きます。</p>
+          </div>
+        </li>
+        <li class="step" data-step="2">
+          <div class="step__fig" data-fig="2" aria-hidden="true"></div>
+          <div class="step__txt">
+<p class="step__n">STEP 2</p>
+          <h3>近くの人が「助ける」</h3>
+          <p>ワンタップでマッチ。相手はニックネームだけ表示されます。</p>
+          </div>
+        </li>
+        <li class="step" data-step="3">
+          <div class="step__fig" data-fig="3" aria-hidden="true"></div>
+          <div class="step__txt">
+<p class="step__n">STEP 3</p>
+          <h3>チャットと地図で合流</h3>
+          <p>歩いて数分の距離の人だけ。地図を見ながら会えます。</p>
+          </div>
+        </li>
+        <li class="step" data-step="4">
+          <div class="step__fig" data-fig="4" aria-hidden="true"></div>
+          <div class="step__txt">
+<p class="step__n">STEP 4</p>
+          <h3>ありがとうを送って解散</h3>
+          <p>終わったら「ありがとう」だけ残して解散。借りた物は、返却時刻にお知らせします。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. ポイント（図3） ============ -->
+<section class="pts" id="points" aria-labelledby="pts-h">
+  <div class="wrap">
+    <div class="pts__head rv">
+      <p class="label"><span>05</span>THANKS POINT</p>
+      <h2 id="pts-h" class="h2"><span class="ph">ありがとうが、</span><span class="ph">ちゃんと返ってくる。</span></h2>
+      <p class="lead">親切が主役、ポイントはご褒美。助けるとたまる「ありがとうポイント」は、各種ポイントやギフト券に交換できる予定です。</p>
+    </div>
+
+    <figure class="fig flow rv" id="figFlow">
+      <div class="flow__grid">
+        <div class="flow__src">
+          <p class="flow__cap">ポイントの原資</p>
+          <ul>
+            <li><svg class="ic" width="26" height="26"><use href="#i-building"/></svg><span>協賛企業</span></li>
+            <li><svg class="ic" width="26" height="26"><use href="#i-town"/></svg><span>自治体・施設</span></li>
+            <li class="free"><svg class="ic" width="26" height="26"><use href="#i-person"/></svg><span><b>助けてもらった人</b><small>任意のお礼（チップ）</small></span><em>利用は無料</em></li>
+          </ul>
+        </div>
+
+        <svg class="flow__ln flow__ln--a" viewBox="0 0 80 220" preserveAspectRatio="none" aria-hidden="true">
+          <path id="pA1" d="M0 36 C40 36 40 110 80 110" /><path id="pA2" d="M0 110 L80 110" /><path id="pA3" d="M0 184 C40 184 40 110 80 110" />
+          <circle r="3.4" fill="#ffb547"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#pA1"/></animateMotion></circle>
+          <circle r="3.4" fill="#ffb547"><animateMotion dur="3.2s" begin="1s" repeatCount="indefinite"><mpath href="#pA2"/></animateMotion></circle>
+          <circle r="3.4" fill="#ffb547"><animateMotion dur="3.2s" begin="2s" repeatCount="indefinite"><mpath href="#pA3"/></animateMotion></circle>
+        </svg>
+        <svg class="flow__ln flow__ln--av" viewBox="0 0 220 56" preserveAspectRatio="none" aria-hidden="true">
+          <path id="pV1" d="M36 0 C36 28 110 28 110 56"/><path id="pV2" d="M110 0 L110 56"/><path id="pV3" d="M184 0 C184 28 110 28 110 56"/>
+          <circle r="3.4" fill="#ffb547"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#pV1"/></animateMotion></circle>
+          <circle r="3.4" fill="#ffb547"><animateMotion dur="3.2s" begin="1s" repeatCount="indefinite"><mpath href="#pV2"/></animateMotion></circle>
+          <circle r="3.4" fill="#ffb547"><animateMotion dur="3.2s" begin="2s" repeatCount="indefinite"><mpath href="#pV3"/></animateMotion></circle>
+        </svg>
+
+        <div class="flow__core">
+          <span class="orb"><i></i></span>
+          <b>ありがとう<br>ポイント</b>
+        </div>
+
+        <div class="flow__ln flow__ln--s"><i></i></div>
+
+        <div class="flow__node">
+          <svg class="ic" width="30" height="30"><use href="#i-heart"/></svg>
+          <b>助けた人</b>
+          <span>ありがとうと一緒に、ポイントがたまる</span>
+        </div>
+
+        <div class="flow__ln flow__ln--s"><i></i></div>
+
+        <div class="flow__node flow__node--end">
+          <svg class="ic" width="30" height="30"><use href="#i-gift"/></svg>
+          <b>各種ポイント・<br>ギフト券に交換</b>
+          <span class="tag">予定</span>
+        </div>
+      </div>
+      <figcaption>お金の出どころは、協賛・自治体や施設・任意のお礼。助けてもらう人は、いつでも無料です。<span class="note">※交換先・条件は決まり次第お知らせします。</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 8. 安心（図4） ============ -->
+<section class="safe" id="safety" aria-labelledby="safe-h">
+  <div class="wrap safe__in">
+    <div class="safe__head rv">
+      <p class="label label--dk"><span>06</span>SAFETY</p>
+      <h2 id="safe-h" class="h2 h2--dk"><span class="ph">知らない人だからこそ、</span><span class="ph">安心の仕組みを。</span></h2>
+      <p class="lead lead--dk">名前は出さない。でも、身元は確か。あなたが誰かは、アプリだけが知っています。</p>
+    </div>
+
+    <figure class="fig id rv" id="figId">
+      <div class="id__stack">
+        <div class="id__layer id__layer--back">
+          <p class="id__cap"><svg class="ic" width="20" height="20"><use href="#i-lock"/></svg>裏側　アプリだけが持つもの</p>
+          <div class="id__box">
+            <div class="id__row"><b>本人確認（eKYC）の情報</b><span>運転免許証などで本人かどうかを確かめる手続き</span></div>
+            <div class="id__bars" aria-hidden="true"><i></i><i></i><i></i></div>
+            <p class="id__lock">相手には表示されません</p>
+          </div>
+        </div>
+        <div class="id__layer id__layer--front">
+          <p class="id__cap"><svg class="ic" width="20" height="20"><use href="#i-mask"/></svg>表側　相手に見えるもの</p>
+          <div class="id__card">
+            <span class="id__av" aria-hidden="true"><svg class="ic" width="34" height="34"><use href="#i-person"/></svg></span>
+            <div class="id__who">
+              <b>ほたる</b>
+              <span class="vbadge"><svg class="ic" width="14" height="14"><use href="#i-badge"/></svg>本人確認済</span>
+            </div>
+            <div class="id__rate" aria-label="評価の表示例">
+              <span>評価</span>
+              <svg viewBox="0 0 80 14" width="80" height="14" aria-hidden="true"><g fill="none" stroke="#ffb547" stroke-width="1.2"><path d="M7 1.5l1.7 3.6 3.8.4-2.9 2.6.8 3.8L7 9.9 3.6 11.9l.8-3.8L1.5 5.5l3.8-.4z"/><path transform="translate(15.5 0)" d="M7 1.5l1.7 3.6 3.8.4-2.9 2.6.8 3.8L7 9.9 3.6 11.9l.8-3.8L1.5 5.5l3.8-.4z"/><path transform="translate(31 0)" d="M7 1.5l1.7 3.6 3.8.4-2.9 2.6.8 3.8L7 9.9 3.6 11.9l.8-3.8L1.5 5.5l3.8-.4z"/><path transform="translate(46.5 0)" d="M7 1.5l1.7 3.6 3.8.4-2.9 2.6.8 3.8L7 9.9 3.6 11.9l.8-3.8L1.5 5.5l3.8-.4z"/><path transform="translate(62 0)" d="M7 1.5l1.7 3.6 3.8.4-2.9 2.6.8 3.8L7 9.9 3.6 11.9l.8-3.8L1.5 5.5l3.8-.4z" stroke-opacity=".4"/></g></svg>
+              <small>表示例</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figcaption>相手に見えるのは、ニックネーム・信頼バッジ・評価だけ。<span class="note note--dk">※画面は表示イメージです。</span></figcaption>
+    </figure>
+
+    <ul class="rules">
+      <li class="rv"><svg class="ic" width="34" height="34"><use href="#i-badge"/></svg><div><h3>本人確認済の人だけが参加</h3><p>参加できるのは、本人確認（eKYC）を終えた人だけ。信頼バッジで見分けられます。</p></div></li>
+      <li class="rv"><svg class="ic" width="34" height="34"><use href="#i-flag"/></svg><div><h3>評価・通報・ブロック</h3><p>お互いを評価でき、困ったときは通報・ブロックがすぐに使えます。</p></div></li>
+      <li class="rv"><svg class="ic" width="34" height="34"><use href="#i-clock"/></svg><div><h3>貸し借りの記録と返却リマインド</h3><p>借りた物は記録に残り、返却時刻に通知でお知らせします。</p></div></li>
+      <li class="rv"><svg class="ic" width="34" height="34"><use href="#i-link"/></svg><div><h3>ポイント目的の自作自演を防ぐ</h3><p>同じ相手との繰り返しや、位置の不一致をチェックします。</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 9. パートナー ============ -->
+<section class="partner" aria-labelledby="pt-h">
+  <div class="wrap">
+    <div class="partner__band rv">
+      <div>
+        <p class="label label--ink"><span>07</span>PARTNER</p>
+        <h2 id="pt-h" class="h2 h2--ink"><span class="ph">親切が多い街を、</span><span class="ph">一緒に。</span></h2>
+        <p class="partner__p">施設・自治体・協賛企業の方へ。ありがとうポイントの原資や、街での取り組みのご相談を受け付ける予定です。</p>
+      </div>
+      <a class="btn btn--ink" href="#partner-contact">パートナーとして相談する</a>
+    </div>
+    <p class="partner__ct" id="partner-contact">お問い合わせ窓口は準備中です。</p>
+  </div>
+</section>
+
+<!-- ============ 10. FAQ ============ -->
+<section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq__in">
+    <div class="faq__head rv">
+      <p class="label"><span>08</span>FAQ</p>
+      <h2 id="faq-h" class="h2">よくあるご質問</h2>
+    </div>
+    <div class="faq__list rv">
+      <details><summary>無料で使えますか？</summary><p>基本無料です。助けてもらう側の利用は無料。お礼（チップ）を贈るかどうかは、任意です。</p></details>
+      <details><summary>知らない人と会うのは、安全ですか？</summary><p>本人確認（身元を確かめる手続き）を終えた人だけが参加でき、お互いの評価・通報・ブロックの仕組みがあります。会うのは数分で終わる距離の人だけです。</p></details>
+      <details><summary>ポイントは何に交換できますか？</summary><p>各種ポイントやギフト券に交換できる予定です。交換先・条件などの詳細は、決まり次第お知らせします。</p></details>
+      <details><summary>iPhoneでは使えますか？</summary><p>まずはAndroid版から始めます。iPhone（iOS）版は対応予定です。時期が決まりましたら、事前登録のメールでお知らせします。</p></details>
+      <details><summary>個人情報はどう扱われますか？</summary><p>相手に表示されるのは、ニックネームと信頼バッジ、評価だけです。本人確認で確かめた内容は、アプリだけが持ち、相手には見えません。事前登録のメールアドレスは、リリースのご案内のためにのみ使います。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11. 事前登録 ============ -->
+<section class="reg" id="register" aria-labelledby="reg-h">
+  <div class="wrap reg__in">
+    <div class="reg__txt rv">
+      <p class="label label--dk"><span>09</span>PRE-REGISTER</p>
+      <h2 id="reg-h" class="h2 h2--dk"><span class="ph">事前登録は、</span><span class="ph">メールだけで。</span></h2>
+      <p class="lead lead--dk">Android版から先にお届けします。リリースのときに、メールでお知らせします。</p>
+    </div>
+
+    <div class="reg__card rv" id="regCard">
+      <form id="regForm" class="form" novalidate>
+        <div class="field-g">
+          <label for="email">メールアドレス</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="example@mail.com" required aria-describedby="emailErr">
+          <p class="err" id="emailErr" role="alert"></p>
+        </div>
+        <fieldset class="field-g">
+          <legend>使っている端末</legend>
+          <div class="seg">
+            <label><input type="radio" name="device" value="android"><span>Android</span></label>
+            <label><input type="radio" name="device" value="iphone"><span>iPhone</span></label>
+          </div>
+          <p class="hint">※iPhone版は対応予定です。</p>
+          <p class="err" id="deviceErr" role="alert"></p>
+        </fieldset>
+        <div class="field-g">
+          <label class="chk"><input type="checkbox" id="agree" name="agree" required><span><a href="#">プライバシーポリシー</a>に同意する</span></label>
+          <p class="err" id="agreeErr" role="alert"></p>
+        </div>
+        <button class="btn btn--lg btn--block" type="submit">事前登録する</button>
+      </form>
+      <div class="done" id="regDone" hidden tabindex="-1">
+        <span class="done__glow" aria-hidden="true"></span>
+        <p class="done__t">ありがとう。</p>
+        <p class="done__s">リリースのとき、いちばんにお知らせします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft__in">
+    <p class="ft__logo">ちょっと助けて <small>Chotto-Help</small></p>
+    <a href="#">プライバシーポリシー</a>
+    <p class="ft__c">© 2026 Chotto-Help</p>
+  </div>
+</footer>
+
+<div class="bar" id="bar" aria-hidden="true">
+  <a class="btn btn--block" href="#register" tabindex="-1">事前登録する（Android先行）</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
